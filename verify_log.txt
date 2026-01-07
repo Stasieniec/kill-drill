@@ -1,0 +1,64 @@
+--- Inspecting train_speech.hdf5 ---
+  Keys: ['speech']
+  Group 'speech' size: 871
+  Sample '.._speech_1272-135031-0001.flac':
+    Shape: (1, 534240)
+    Type: float32
+    Min: -0.4123547077178955, Max: 0.33054277300834656, Mean: -8.731219713808969e-05
+  Sample '.._speech_1272-135031-0002.flac':
+    Shape: (1, 550800)
+    Type: float32
+    Min: -0.3537760376930237, Max: 0.40426814556121826, Mean: -9.311641042586416e-05
+  Sample '.._speech_1272-135031-0004.flac':
+    Shape: (1, 202800)
+    Type: float32
+    Min: -0.4009554088115692, Max: 0.4141141176223755, Mean: -7.879481563577428e-05
+
+--- Inspecting train_noise.hdf5 ---
+  Keys: ['noise']
+  Group 'noise' size: 212
+  Sample '.._noise_drill_0_000.wav':
+    Shape: (1, 480000)
+    Type: float32
+    Min: -0.4981689453125, Max: 0.488006591796875, Mean: -8.799934221315198e-06
+  Sample '.._noise_drill_0_002.wav':
+    Shape: (1, 480000)
+    Type: float32
+    Min: -0.455963134765625, Max: 0.445892333984375, Mean: -8.130836249620188e-06
+  Sample '.._noise_drill_0_003.wav':
+    Shape: (1, 480000)
+    Type: float32
+    Min: -0.7125244140625, Max: 0.615570068359375, Mean: -8.2243604992982e-06
+
+--- Inspecting valid_speech.hdf5 ---
+  Keys: ['speech']
+  Group 'speech' size: 108
+  Sample '.._speech_1272-135031-0000.flac':
+    Shape: (1, 522480)
+    Type: float32
+    Min: -0.45810067653656006, Max: 0.5522215962409973, Mean: -8.866230928106233e-05
+  Sample '.._speech_1272-135031-0003.flac':
+    Shape: (1, 228240)
+    Type: float32
+    Min: -0.27407243847846985, Max: 0.2836894989013672, Mean: -8.722125494387001e-05
+  Sample '.._speech_1272-135031-0011.flac':
+    Shape: (1, 152640)
+    Type: float32
+    Min: -0.5384509563446045, Max: 0.5739652514457703, Mean: -9.312137262895703e-05
+
+--- Inspecting valid_noise.hdf5 ---
+  Keys: ['noise']
+  Group 'noise' size: 26
+  Sample '.._noise_drill_0_001.wav':
+    Shape: (1, 480000)
+    Type: float32
+    Min: -0.849884033203125, Max: 0.663818359375, Mean: -6.311480319709517e-06
+  Sample '.._noise_drill_0_011.wav':
+    Shape: (1, 480000)
+    Type: float32
+    Min: -0.370513916015625, Max: 0.29345703125, Mean: -7.866414307500236e-06
+  Sample '.._noise_drill_0_024.wav':
+    Shape: (1, 480000)
+    Type: float32
+    Min: -0.709930419921875, Max: 0.611083984375, Mean: -7.868067768868059e-06
+

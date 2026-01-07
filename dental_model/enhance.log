@@ -1,0 +1,44 @@
+2026-01-07 15:43:00 | INFO     | DF | Running on torch 2.5.1+cu121
+2026-01-07 15:43:00 | INFO     | DF | Running on host thinkpadp1g7
+2026-01-07 15:43:00 | INFO     | DF | Git commit: d375b2d, branch: main
+2026-01-07 15:43:00 | INFO     | DF | Loading model settings of dental_model
+2026-01-07 15:43:00 | INFO     | DF | Running with post-filter (beta: 0.02)
+2026-01-07 15:43:00 | INFO     | DF | Initializing model `deepfilternet3`
+2026-01-07 15:43:00 | INFO     | DF | Found checkpoint dental_model/checkpoints/model_7.ckpt.best with epoch 7
+2026-01-07 15:43:00 | INFO     | DF | Running on device cuda:0
+2026-01-07 15:43:00 | INFO     | DF | Model loaded
+2026-01-07 15:47:25 | INFO     | DF | Running on torch 2.5.1+cu121
+2026-01-07 15:47:25 | INFO     | DF | Running on host thinkpadp1g7
+2026-01-07 15:47:25 | INFO     | DF | Git commit: d375b2d, branch: main
+2026-01-07 15:47:25 | INFO     | DF | Loading model settings of dental_model
+2026-01-07 15:47:25 | INFO     | DF | Running with post-filter (beta: 0.02)
+2026-01-07 15:47:25 | INFO     | DF | Initializing model `deepfilternet3`
+2026-01-07 15:47:25 | WARNING  | DF | Could not find `best` checkpoint. Checking for default...
+2026-01-07 15:47:25 | ERROR    | DF | Could not find a checkpoint
+2026-01-07 16:28:02 | INFO     | DF | Running on torch 2.5.1+cu121
+2026-01-07 16:28:02 | INFO     | DF | Running on host thinkpadp1g7
+2026-01-07 16:28:02 | INFO     | DF | Git commit: d375b2d, branch: main
+2026-01-07 16:28:02 | INFO     | DF | Loading model settings of dental_model
+2026-01-07 16:28:02 | INFO     | DF | Running with post-filter (beta: 0.02)
+2026-01-07 16:28:02 | INFO     | DF | Initializing model `deepfilternet3`
+2026-01-07 16:28:02 | INFO     | DF | Found checkpoint dental_model/checkpoints/model_113.ckpt.best with epoch 113
+2026-01-07 16:28:02 | INFO     | DF | Running on device cuda:0
+2026-01-07 16:28:02 | INFO     | DF | Model loaded
+2026-01-07 16:30:44 | INFO     | DF | Running on torch 2.5.1+cu121
+2026-01-07 16:30:44 | INFO     | DF | Running on host thinkpadp1g7
+2026-01-07 16:30:44 | INFO     | DF | Git commit: d375b2d, branch: main
+2026-01-07 16:30:44 | INFO     | DF | Loading model settings of dental_model
+2026-01-07 16:30:44 | INFO     | DF | Running with post-filter (beta: 0.02)
+2026-01-07 16:30:44 | INFO     | DF | Initializing model `deepfilternet3`
+2026-01-07 16:30:45 | INFO     | DF | Found checkpoint /home/stas/Desktop/kill-drill/dental_model/checkpoints/model_113.ckpt.best with epoch 113
+2026-01-07 16:30:45 | INFO     | DF | Running on device cuda:0
+2026-01-07 16:30:45 | INFO     | DF | Model loaded
+2026-01-07 16:32:36 | INFO     | DF | Running on torch 2.5.1+cu121
+2026-01-07 16:32:36 | INFO     | DF | Running on host thinkpadp1g7
+2026-01-07 16:32:36 | INFO     | DF | Git commit: d375b2d, branch: main
+2026-01-07 16:32:36 | INFO     | DF | Loading model settings of dental_model
+2026-01-07 16:32:36 | INFO     | DF | Running with post-filter (beta: 0.02)
+2026-01-07 16:32:36 | INFO     | DF | Initializing model `deepfilternet3`
+2026-01-07 16:32:36 | INFO     | DF | Found checkpoint /home/stas/Desktop/kill-drill/dental_model/checkpoints/model_113.ckpt.best with epoch 113
+2026-01-07 16:32:36 | INFO     | DF | Running on device cuda:0
+2026-01-07 16:32:36 | INFO     | DF | Model loaded
